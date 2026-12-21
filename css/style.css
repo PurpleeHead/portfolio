@@ -3003,3 +3003,28 @@ a:focus-visible {
   .lingvera-preview__lessons { gap:5px; }
   .lingvera-preview__lesson { padding:7px; }
 }
+
+
+/* nummioX portfolio preview */
+.project__image--nummiox .project__browser-screen { background: #101b24; }
+.nummiox-preview { min-height: 340px; padding: 22px; color: #eef4f3; background: radial-gradient(circle at 88% 12%, #25483f 0, transparent 34%), #101b24; font-family: inherit; }
+.nummiox-preview__top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.nummiox-preview__brand { font-size:15px; font-weight:750; letter-spacing:-.04em; }
+.nummiox-preview__brand i { display:inline-grid; place-items:center; width:24px; height:24px; margin-right:5px; border-radius:8px; background:#b8e4a0; color:#15251c; font-style:normal; }
+.nummiox-preview__brand span { color:#b8e4a0; }
+.nummiox-preview__period { color:#aab8b6; font-size:7px; letter-spacing:.12em; }
+.nummiox-preview__heading { margin:24px 0 13px; font-size:20px; letter-spacing:-.05em; }
+.nummiox-preview__heading b { color:#b8e4a0; font-weight:650; }
+.nummiox-preview__balance { display:flex; flex-direction:column; gap:7px; padding:15px 17px; border:1px solid #ffffff1a; border-radius:13px; background:#ffffff0b; }
+.nummiox-preview__balance small,.nummiox-preview__stats small,.nummiox-preview__bottom>span:first-child { color:#aab8b6; font-size:7px; letter-spacing:.13em; }
+.nummiox-preview__balance strong { font-size:25px; letter-spacing:-.05em; }
+.nummiox-preview__balance>span { color:#b8e4a0; font-size:8px; }
+.nummiox-preview__stats { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; }
+.nummiox-preview__stats>div { display:flex; flex-direction:column; gap:6px; padding:12px; border:1px solid #ffffff16; border-radius:11px; background:#ffffff08; }
+.nummiox-preview__stats b { font-size:13px; }
+.nummiox-preview__stats i { color:#b8e4a0; font-size:8px; font-style:normal; }
+.nummiox-preview__bottom { display:flex; flex-direction:column; gap:8px; margin-top:15px; }
+.nummiox-preview__payment { display:flex; align-items:center; gap:7px; color:#dce6e3; font-size:9px; }
+.nummiox-preview__payment i { width:6px; height:6px; border-radius:50%; background:#b8e4a0; }
+.nummiox-preview__payment b { margin-left:auto; font-size:9px; font-weight:650; }
+@media (max-width: 480px) { .nummiox-preview { min-height:300px; padding:16px; } .nummiox-preview__heading { margin-top:18px; font-size:18px; } }
