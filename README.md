@@ -42,7 +42,7 @@ A responsive portfolio built with semantic HTML, CSS, and vanilla JavaScript. It
 
 A full-stack finance tracker for personal and shared household budgets. It covers income, expenses, recurring obligations, debt balances and partial repayments, with account-based access, a bilingual responsive interface, and a PostgreSQL backend. The current public preview is a staging deployment; it is intended for product review and testing, not represented as a production release.
 
-- [Staging demo](https://nummiox-staging.onrender.com/)
+- [Staging demo](https://flowmoney-app.onrender.com/ (production) · https://nummiox-staging.onrender.com/ (staging))
 - [GitHub repository](https://github.com/PurpleeHead/FlowMoney)
 
 ### 02. PromptLab — AI Prompt Workspace

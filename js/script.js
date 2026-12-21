@@ -31,6 +31,7 @@
  "projects.nummiox.feature4": "English / Russian interface",
  "projects.nummiox.feature5": "Authentication, REST API and PostgreSQL",
  "projects.nummiox.feature6": "Responsive web app and Telegram integration",
+ "projects.nummiox.production": "Production App",
  "projects.nummiox.demo": "Staging Demo",
 "projects.promptlab.description":
  "A practical workspace for building a reusable prompt library, testing template variables, and keeping useful AI instructions organized. Built with React and TypeScript, it combines local-first storage, collections, search, favorites, and data export into a foundation that can grow into a more powerful productivity tool.",
@@ -139,6 +140,7 @@
  "projects.nummiox.feature4": "Русский и английский интерфейс",
  "projects.nummiox.feature5": "Авторизация, REST API и PostgreSQL",
  "projects.nummiox.feature6": "Адаптивное веб-приложение и интеграция с Telegram",
+ "projects.nummiox.production": "Рабочая версия",
  "projects.nummiox.demo": "Тестовая версия",
 "projects.promptlab.description":
  "Практичное пространство для создания собственной библиотеки промптов, проверки переменных шаблонов и систематизации полезных AI-инструкций. Построено на React и TypeScript: локальное хранение, подборки, поиск, избранное и экспорт данных создают основу для дальнейшего развития в полноценный инструмент продуктивности.",
