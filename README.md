@@ -38,14 +38,21 @@ A responsive portfolio built with semantic HTML, CSS, and vanilla JavaScript. It
 
 ## Featured projects
 
-### 01. PromptLab — AI Prompt Workspace
+### 01. nummioX — Personal & Household Finance App
+
+A full-stack finance tracker for personal and shared household budgets. It covers income, expenses, recurring obligations, debt balances and partial repayments, with account-based access, a bilingual responsive interface, and a PostgreSQL backend. The current public preview is a staging deployment; it is intended for product review and testing, not represented as a production release.
+
+- [Staging demo](https://nummiox-staging.onrender.com/)
+- [GitHub repository](https://github.com/PurpleeHead/FlowMoney)
+
+### 02. PromptLab — AI Prompt Workspace
 
 A productivity-focused web app for building and maintaining a reusable library of AI prompts. It helps users keep instructions organized, find the right template quickly, personalize prompts with variables, preview the final text, and manage collections and favorites. Built with React, TypeScript, Vite, and SCSS, with local-first data storage, JSON/CSV import and export, and tested core utilities. The project has room to evolve with features such as richer prompt workflows, collaboration, and optional cloud sync.
 
 - [Live demo](https://purpleehead.github.io/PromptLab/)
 - [GitHub repository](https://github.com/PurpleeHead/PromptLab)
 
-### 02. Lingvéra — Telegram English Learning Mini App
+### 03. Lingvéra — Telegram English Learning Mini App
 
 A deployed Telegram-first learning MVP with a React + TypeScript Mini App, FastAPI backend, PostgreSQL/SQLite persistence, server-side answer validation, progress tracking, and vocabulary review scheduling. The A1 starter course contains 30 lessons and 120 exercises. The Telegram bot provides the `/start` entry point.
 
@@ -54,41 +61,41 @@ A deployed Telegram-first learning MVP with a React + TypeScript Mini App, FastA
 - [GitHub repository](https://github.com/PurpleeHead/Lingv-ra)
 - [API health](https://lingv-ra.onrender.com/health)
 
-### 03. Sminex
+### 04. Sminex
 
 Responsive residential complex landing page built from a provided design, with SCSS, BEM, SVG, and optimized imagery.
 
 - [Live demo](https://purpleehead.github.io/sminex/)
 - [GitHub repository](https://github.com/PurpleeHead/sminex)
 
-### 04. Personal Notes App
+### 05. Personal Notes App
 
 Full-stack notes application built with React, TypeScript, Express, JWT, LowDB, and Zod.
 
 - [GitHub repository](https://github.com/PurpleeHead/personal-notes-app)
 
-### 05. Whitemark
+### 06. Whitemark
 
 Responsive contacts page featuring an animated preloader and SVG/CSS animations.
 
 - [Live demo](https://purpleehead.github.io/whitemark-preview/)
 - [GitHub repository](https://github.com/PurpleeHead/whitemark-preview)
 
-### 06. W-Wave
+### 07. W-Wave
 
 Responsive one-page website built from a provided design.
 
 - [Live demo](https://purpleehead.github.io/w-wave/)
 - [GitHub repository](https://github.com/PurpleeHead/w-wave)
 
-### 07. Evcalid
+### 08. Evcalid
 
 Responsive one-page website created to practice frontend layout and responsive implementation.
 
 - [Live demo](https://purpleehead.github.io/Evcalid/)
 - [GitHub repository](https://github.com/PurpleeHead/Evcalid)
 
-### 08. Lagoona
+### 09. Lagoona
 
 Static one-page hotel website created for HTML/CSS layout practice.
 
